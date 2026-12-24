@@ -1,0 +1,1 @@
+package com.hotel.operations.repository; import com.hotel.operations.entity.HousekeepingTask; import org.springframework.data.jpa.repository.JpaRepository; public interface HousekeepingTaskRepository extends JpaRepository<HousekeepingTask,Long>{}

@@ -1,0 +1,7 @@
+package com.hotel.operations.entity;
+import jakarta.persistence.*; import jakarta.validation.constraints.*;
+@Entity @Table(name="guests", uniqueConstraints={@UniqueConstraint(columnNames="guestCode"),@UniqueConstraint(columnNames="identityReference")})
+public class Guest {
+ @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long guestId; @NotBlank @Size(max=30) private String guestCode; @NotBlank @Size(max=120) private String fullName; @NotBlank @Pattern(regexp="^[0-9+() -]{7,25}$") private String phone; @Email @Size(max=120) private String email; @Size(max=300) private String address; @NotBlank @Size(max=40) private String identityType; @NotBlank @Size(max=80) private String identityReference;
+ public Long getGuestId(){return guestId;} public void setGuestId(Long v){guestId=v;} public String getGuestCode(){return guestCode;} public void setGuestCode(String v){guestCode=v;} public String getFullName(){return fullName;} public void setFullName(String v){fullName=v;} public String getPhone(){return phone;} public void setPhone(String v){phone=v;} public String getEmail(){return email;} public void setEmail(String v){email=v;} public String getAddress(){return address;} public void setAddress(String v){address=v;} public String getIdentityType(){return identityType;} public void setIdentityType(String v){identityType=v;} public String getIdentityReference(){return identityReference;} public void setIdentityReference(String v){identityReference=v;}
+}
