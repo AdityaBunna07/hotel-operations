@@ -4,14 +4,14 @@ Spring Boot + MySQL API with an Angular dashboard. It manages the five required 
 
 ## Requirements
 
-Install JDK 21, Maven 3.9+, MySQL 8+, Node.js 20+, and Angular CLI. This computer does not currently have a Java runtime, so the backend could not be compiled here.
+Install JDK 21, Maven 3.9+, and Node.js 20+. The API uses an embedded H2 database by default, so MySQL is optional.
 
 ## Run
 
-1. Create the database by running `database/schema.sql` in MySQL Workbench (or let Hibernate create it).
-2. Set `DB_USERNAME` and `DB_PASSWORD` environment variables if your MySQL credentials are not `root` / blank.
-3. Run `mvn spring-boot:run` from `backend`.
-4. Run `npm install` then `npm start` from `frontend`.
+1. Run `mvn spring-boot:run` from `backend`.
+2. Run `npm install` then `npm start` from `frontend`.
+
+To use MySQL instead, run `database/schema.sql` and set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD` before starting the API.
 
 The API runs on `http://localhost:8080`; the UI runs on `http://localhost:4200`.
 

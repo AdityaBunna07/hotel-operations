@@ -6,4 +6,8 @@ node_modules/
 dist/
 .env
 application-local.properties
+.tools/
+*.log
+data/
+.angular/
 
