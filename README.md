@@ -15,6 +15,10 @@ To use MySQL instead, run `database/schema.sql` and set `DB_URL`, `DB_USERNAME`,
 
 The API runs on `http://localhost:8080`; the UI runs on `http://localhost:4200`.
 
+## Deployment
+
+The frontend is published through GitHub Pages. The backend is ready for Render: in the Render dashboard, select **New > Blueprint**, connect this GitHub repository, and deploy the root `render.yaml`. Render builds the `backend/Dockerfile` and provides the API at `https://hotel-operations-api-adityabunna07.onrender.com`.
+
 ## API summary
 
 All five resources support collection GET, GET by ID, POST, PUT and DELETE: `/api/room-types`, `/api/rooms`, `/api/guests`, `/api/reservations`, `/api/housekeeping-tasks`.
